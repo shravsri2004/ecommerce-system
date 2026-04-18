@@ -1,0 +1,25 @@
+<div class="product-list">
+
+  <h2>Product List</h2>
+
+  <table border="1" cellpadding="10">
+
+    <tr>
+      <th>Product ID</th>
+      <th>Product Name</th>
+      <th>Price</th>
+      <th>Action</th>
+    </tr>
+
+    <tr *ngFor="let p of products; let i = index">
+      <td>{{p.pid}}</td>
+      <td>{{p.pname}}</td>
+      <td>{{p.price}}</td>
+      <td>
+        <button (click)="deleteProduct(i)">Delete</button>
+      </td>
+    </tr>
+
+  </table>
+
+</div>

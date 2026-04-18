@@ -1,0 +1,28 @@
+<h1>Search Product</h1>
+
+<input type="text" [(ngModel)]="searchText">
+<button (click)="search()">Search</button>
+
+<br><br>
+
+<h2>Product List</h2>
+
+<div *ngIf="noResult">
+  No product found
+</div>
+<table border="1" cellpadding="8">
+
+<tr>
+  <th>Id</th>
+  <th>Name</th>
+  <th>Price</th>
+</tr>
+
+<tr *ngFor="let p of filtered">
+  <td>{{p.pid}}</td>
+  <td>{{p.pname}}</td>
+  <td>{{p.price}}</td>
+</tr>
+
+</table>
+
